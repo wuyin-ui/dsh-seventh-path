@@ -1,0 +1,13 @@
+# 第七来路 —— bundle patch
+# 插件详情「包含的组件」按这里的每一行列出组件，因此这里插入两行：
+#   seventh-path         → Host 扫描 API + 左侧栏入口（client.js）
+#   seventh-path-popover → 会话标题栏右上角的小窗入口（popover/client.js）
+# 第二行用子包自己的包名；该子包位于本包 popover/ 目录，通过 profile 的
+# node_modules 链接解析到，浏览器模块身份是它自己的包名。
+- insert:
+    - id: seventh-path
+      name: '@wuyinui/dsh-seventh-path'
+      config: {}
+    - id: seventh-path-popover
+      name: '@wuyinui/dsh-seventh-path-popover'
+      config: {}

@@ -1,0 +1,36 @@
+{
+  "name": "@wuyinui/dsh-seventh-path",
+  "version": "1.5.0",
+  "private": true,
+  "description": "第七来路 — 汇总各个对话产出的成品文件（文档/表格/图片等）及其 .vN.bak 备份，按产出时间树状展示，并可一键跳回来源对话",
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "author": "ui",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "popover",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "platform": "web"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Seventh Path · Popover entry",
+    "description": "The deliverables popover in the session header: current-session output files and their .vN.bak backups. This component controls only the popover entry and the file formats it shows."
+  }
+}

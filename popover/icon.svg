@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="第七来路 · 顶端小窗入口">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#3B6FE0"/>
+  <rect x="13" y="22" width="38" height="30" rx="5" fill="none" stroke="#FFFFFF" stroke-width="3.6"/>
+  <path d="M21 32 L30 32 M21 41 L36 41" fill="none" stroke="#C7D8FF" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="33" y="10" width="21" height="16" rx="4" fill="#FFD66B" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="48" cy="14" r="1.6" fill="#3B6FE0"/>
+</svg>
